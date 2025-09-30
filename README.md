@@ -1,6 +1,4 @@
-# Advanced Excel Applications Final Project - Adidas sales analysis (2020-2022)
-
-## Overview
+# Advanced Excel Applications Final Project
 
 This Excel-based project offers a comprehensive analysis of the Adidas brand sales in north America between 2020-2022. It combines advanced Excel features, statistical methods, and data visualization to provide insights into the company's sales methods and data.
 
@@ -36,13 +34,6 @@ This Excel-based project offers a comprehensive analysis of the Adidas brand sal
 - Microsoft Excel (version 2016 or later recommended)
 - Enabled macros for full functionality
 
-## Author
-
-- Alon Achituv
-- Niv Meirovitz
-- Michal Gur
-- Tamar Gil
-- Noa Ezri
 
 ## Acknowledgments
 
